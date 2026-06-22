@@ -1,0 +1,60 @@
+.body {
+  font-family: Helvetica;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  gap: 52px;
+  padding-bottom: 52px;
+  padding-top: 52px;
+  text-align: center;
+  flex-flow: row wrap;
+  background-color: bisque;
+}
+
+.playerScore, .computerScore, .roundOutcome, .title {
+  text-align: center;
+  padding: 32px;
+  font-size: 36px;
+  font-weight: bolder;
+  color: #1f2937;
+  background-color: paleturquoise;
+}
+
+.title {
+  text-shadow: 1px 1px 1px bisque,
+  2px 2px 1px bisque;
+  font-size: 48px;
+}
+
+.buttons {
+  max-width: 200px;
+}
+
+.pics {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.btns {
+  background-color: white;
+  color: black;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  width: 149px;
+  border-radius: 7px;
+}
+
+.btns {
+  transition-duration: 0.4s;
+}
+
+.btns:hover {
+  background-color: turquoise;
+  color: white;
+}
